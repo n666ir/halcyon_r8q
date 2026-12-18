@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <remote name="github" 
+            fetch="https://github.com/"
+            revision="lineage-24.0" />
+  
+  <!-- Device Tree: Samsung Galaxy S20 FE (r8q) -->
+  <project path="device/samsung/r8q" name="ata-kaner/android_device_samsung_r8q" remote="github" />
+
+  <!-- Device Tree: Samsung SM8250 Common (Kona family) -->
+  <project path="device/samsung/sm8250-common" name="ata-kaner/android_device_samsung_sm8250-common" remote="github" />
+
+  <!-- Kernel: Samsung SM8250 -->
+  <project path="kernel/samsung/sm8250" name="ata-kaner/android_kernel_samsung_sm8250" remote="github" />
+
+  <!-- Vendor Blobs: Samsung Galaxy S20 FE (r8q) Specific -->
+  <project path="vendor/samsung/r8q" name="ata-kaner/proprietary_vendor_samsung_r8q" remote="github" />
+
+  <!-- Vendor Blobs: Samsung SM8250 Common (Shared across Kona devices) -->
+  <project path="vendor/samsung/sm8250-common" name="ata-kaner/proprietary_vendor_samsung_sm8250-common" remote="github" />
+  
+  <!-- Hardware Samsung -->
+  <project path="hardware/samsung" name="ata-kaner/android_hardware_samsung" remote="github" />
+  <project path="hardware/samsung_slsi/nfc" name="LineageOS/android_hardware_samsung_slsi_nfc" remote="github" />
+
+</manifest>
