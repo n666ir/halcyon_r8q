@@ -21,6 +21,14 @@ curl -L https://raw.githubusercontent.com/n666ir/device.mk/main/device.mk \
 sed -i 's/lineage_r8q/halcyon_r8q/g' device/samsung/r8q/AndroidProducts.mk
 
 ```
+## (Optional; only do when build failed) Remove unnecesary packages (it's save to remove)
+
+```bash
+cd hardware/samsung/packages/
+rm -rf AdvancedDisplay
+rm -rf Doze
+```
+
 ## Shipping GMS
 
 ```bash
