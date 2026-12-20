@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
+    <remove-project name="hardware_qcom-caf_sm8250_display" />
+    
     <remote name="gitlab"
             fetch="https://gitlab.com/" />
     <remote name="vanadium"
