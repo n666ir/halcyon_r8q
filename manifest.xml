@@ -11,7 +11,7 @@
   <project path="device/samsung/sm8250-common" name="ata-kaner/android_device_samsung_sm8250-common" remote="github" />
 
   <!-- Kernel: Samsung SM8250 -->
-  <project path="kernel/samsung/sm8250" name="ata-kaner/android_kernel_samsung_sm8250" remote="github" />
+  <project path="kernel/samsung/sm8250" name="doubledashdot/kernel_qcom_sm8250" remote="github" revision="vanadium/downstream" />
 
   <!-- Vendor Blobs: Samsung Galaxy S20 FE (r8q) Specific -->
   <project path="vendor/samsung/r8q" name="ata-kaner/proprietary_vendor_samsung_r8q" remote="github" />
