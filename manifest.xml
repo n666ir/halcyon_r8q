@@ -25,8 +25,9 @@
   <project path="hardware/qcom-caf/sm8250/display" name="sm8250/common/hardware/qcom-caf_display" remote="vanadium" />
     
   <!-- Vendor -->
-  <project path="vendor/samsung/r8q" name="sm8250/samsung/r8q/downstream/vendor.git" remote="vanadium" />
-  <project path="vendor/samsung/sm8250-common" name="sm8250/samsung/common/vendor.git" remote="vanadium" />
+  <project path="vendor/samsung/r8q" name="ata-kaner/proprietary_vendor_samsung_r8q" remote="github" />
+  <project path="vendor/samsung/sm8250-common" name="ata-kaner/proprietary_vendor_samsung_sm8250-common" remote="github" />
+
   
   <!-- Hardware -->
   <project path="hardware/samsung" name="ata-kaner/android_hardware_samsung" remote="github" />
