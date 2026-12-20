@@ -22,12 +22,6 @@ https://raw.githubusercontent.com/n666ir/halcyon_r8q/main/halcyon-r8q.mk \
 sed -i 's/lineage_r8q/halcyon_r8q/g' device/samsung/r8q/AndroidProducts.mk
 
 ```
-## (Do when build failed) Remove non-mandatory dependencies (ROM still working without them)
-
-```bash
-python3 -c 'from pathlib import Path; import re; p=Path("device/samsung/sm8250-common/common.mk"); s=p.read_text(); s=re.sub(r"(?ms)^ifneq \(\$\(TARGET_IS_TABLET\),true\)\nPRODUCT_PACKAGES \+= \\\n\s+(?:AdvancedDisplay|SamsungDoze|FlipFlap)\nendif\n?", "", s); p.write_text(s)'
-rm -rf hardware/samsung/packages/{AdvancedDisplay,Doze,FlipFlap}
-```
 
 ## Shipping GMS
 
