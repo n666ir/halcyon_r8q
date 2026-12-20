@@ -22,7 +22,7 @@
   <project path="prebuilts/clang/host/linux-x86/clang-r596125" name="crdroidandroid/android_prebuilts_clang_host_linux-x86_clang-r596125" remote="gitlab" revision="16.0" />
 
   <!-- Qualcomm CAF Display -->
-  <project name="sm8250/common/hardware/qcom-caf_display" path="hardware/qcom-caf/sm8250/display" remote="vanadium" />
+  <project path="hardware/qcom-caf/sm8250/display" name="sm8250/common/hardware/qcom-caf_display" remote="vanadium" />
     
   <!-- Vendor -->
   <project path="vendor/samsung/r8q" name="sm8250/samsung/r8q/downstream/vendor.git" remote="vanadium" />
