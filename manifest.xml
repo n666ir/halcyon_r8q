@@ -1,25 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
+    <remote name="vanadium"
+            fetch="https://gitlab.com/vanadium-oss/"
+            revision="seventeen" />
     <remote name="github" 
             fetch="https://github.com/"
             revision="lineage-24.0" />
   
-  <!-- Device Tree: Samsung Galaxy S20 FE (r8q) -->
+  <!-- Device Tree -->
   <project path="device/samsung/r8q" name="ata-kaner/android_device_samsung_r8q" remote="github" />
-
-  <!-- Device Tree: Samsung SM8250 Common (Kona family) -->
   <project path="device/samsung/sm8250-common" name="ata-kaner/android_device_samsung_sm8250-common" remote="github" />
 
-  <!-- Kernel: Samsung SM8250 -->
+  <!-- Kernel -->
   <project path="kernel/samsung/sm8250" name="doubledashdot/kernel_qcom_sm8250" remote="github" revision="vanadium/downstream" />
 
-  <!-- Vendor Blobs: Samsung Galaxy S20 FE (r8q) Specific -->
-  <project path="vendor/samsung/r8q" name="ata-kaner/proprietary_vendor_samsung_r8q" remote="github" />
+  <!-- Kernel Clang -->
+  <project path="prebuilts/clang/host/linux-x86/clang-r596125" name="crdroidandroid/android_prebuilts_clang_host_linux-x86_clang-r596125" remote="gitlab" revision="16.0" />
 
-  <!-- Vendor Blobs: Samsung SM8250 Common (Shared across Kona devices) -->
-  <project path="vendor/samsung/sm8250-common" name="ata-kaner/proprietary_vendor_samsung_sm8250-common" remote="github" />
+  <!-- Qualcomm CAF Display -->
+  <project name="sm8250/common/hardware/qcom-caf_display" path="hardware/qcom-caf/sm8250/display" remote="vanadium" />
+    
+  <!-- Vendor -->
+  <project path="vendor/samsung/r8q" name="sm8250/samsung/r8q/downstream/vendor.git" remote="vanadium" />
+  <project path="vendor/samsung/sm8250-common" name="sm8250/samsung/common/vendor.git" remote="vanadium" />
   
-  <!-- Hardware Samsung -->
+  <!-- Hardware -->
   <project path="hardware/samsung" name="ata-kaner/android_hardware_samsung" remote="github" />
   <project path="hardware/samsung_slsi/nfc" name="LineageOS/android_hardware_samsung_slsi_nfc" remote="github" />
 
