@@ -8,7 +8,12 @@
     <remote name="github" 
             fetch="https://github.com/"
             revision="lineage-24.0" />
-  
+    
+<remove-project path="hardware/qcom-caf/sm8250/display" />
+
+<project name="sm8250/common/hardware/qcom-caf_display"
+    path="hardware/qcom-caf/sm8250/display"
+    remote="vanadium" />
   <!-- Device Tree -->
   <project path="device/samsung/r8q" name="ata-kaner/android_device_samsung_r8q" remote="github" />
   <project path="device/samsung/sm8250-common" name="ata-kaner/android_device_samsung_sm8250-common" remote="github" />
