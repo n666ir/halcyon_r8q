@@ -1,36 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-    <remove-project name="hardware_qcom-caf_sm8250_display" />
-    
+    <!-- GitLab remote -->
     <remote name="gitlab"
-            fetch="https://gitlab.com/" />
+            fetch="https://gitlab.com/"
     <remote name="vanadium"
             fetch="https://gitlab.com/vanadium-oss/"
             revision="seventeen" />
-    <remote name="github" 
-            fetch="https://github.com/"
-            revision="lineage-24.0" />
 
-  <!-- Device Tree -->
-  <project path="device/samsung/r8q" name="ata-kaner/android_device_samsung_r8q" remote="github" />
-  <project path="device/samsung/sm8250-common" name="ata-kaner/android_device_samsung_sm8250-common" remote="github" />
+    <remove-project name="platform/hardware/samsung/nfc" />
+    <remove-project name="hardware_qcom-caf_sm8250_display" />
 
-  <!-- Kernel -->
-  <project path="kernel/samsung/sm8250" name="doubledashdot/kernel_qcom_sm8250" remote="github" revision="vanadium/downstream" />
+    <!-- Device repos -->
+    <project name="sm8250/samsung/r8q/downstream/device.git" path="device/samsung/r8q" remote="vanadium" />
+    <project name="sm8250/samsung/common/device.git" path="device/samsung/sm8250-common" remote="vanadium" />
 
-  <!-- Kernel Clang -->
-  <project path="prebuilts/clang/host/linux-x86/clang-r596125" name="crdroidandroid/android_prebuilts_clang_host_linux-x86_clang-r596125" remote="gitlab" revision="16.0" />
+    <!-- Vendor repos -->
+    <project name="sm8250/samsung/r8q/downstream/vendor.git" path="vendor/samsung/r8q" remote="vanadium" />
+    <project name="sm8250/samsung/common/vendor.git" path="vendor/samsung/sm8250-common" remote="vanadium" />
 
-  <!-- Qualcomm CAF Display -->
-  <project path="hardware/qcom-caf/sm8250/display" name="sm8250/common/hardware/qcom-caf_display" remote="vanadium" />
+    <!-- Kernel -->
+    <project name="sm8250/samsung/common/kernel.git" path="kernel/samsung/sm8250" remote="vanadium" revision="vanadium/downstream"/>
+
+    <!-- Kernel Clang -->
+    <project path="prebuilts/clang/host/linux-x86/clang-r596125" name="crdroidandroid/android_prebuilts_clang_host_linux-x86_clang-r596125" remote="gitlab" revision="16.0" />
+
+    <!-- Qualcomm CAF Display -->
+    <project name="sm8250/common/hardware/qcom-caf_display" path="hardware/qcom-caf/sm8250/display" remote="vanadium" />
+
+    <!-- Hardware dependencies -->
+    <project name="common/hardware/samsung.git" path="hardware/samsung" remote="vanadium" />
+    <project name="common/hardware/nfc.git" path="hardware/samsung/nfc" remote="vanadium" />
+    <project name="common/hardware/slsi-nfc.git" path="hardware/samsung_slsi/nfc" remote="vanadium" />
     
-  <!-- Vendor -->
-  <project path="vendor/samsung/r8q" name="ata-kaner/proprietary_vendor_samsung_r8q" remote="github" />
-  <project path="vendor/samsung/sm8250-common" name="ata-kaner/proprietary_vendor_samsung_sm8250-common" remote="github" />
-
-  
-  <!-- Hardware -->
-  <project path="hardware/samsung" name="ata-kaner/android_hardware_samsung" remote="github" />
-  <project path="hardware/samsung_slsi/nfc" name="LineageOS/android_hardware_samsung_slsi_nfc" remote="github" />
-
 </manifest>
