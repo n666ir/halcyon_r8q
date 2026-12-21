@@ -2,7 +2,7 @@
 <manifest>
     <!-- GitLab remote -->
     <remote name="gitlab"
-            fetch="https://gitlab.com/"
+            fetch="https://gitlab.com/" />
     <remote name="vanadium"
             fetch="https://gitlab.com/vanadium-oss/"
             revision="seventeen" />
